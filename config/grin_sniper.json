@@ -1,0 +1,7 @@
+{
+  "package": "grin-sniper",
+  "target": "Grin",
+  "version": "v1.2.7",
+  "arch": "x86_64",
+  "salt": "680b63"
+}
