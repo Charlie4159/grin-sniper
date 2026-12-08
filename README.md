@@ -1,6 +1,6 @@
 ![Grin](./assets/hero.svg)
 
-### [**📘 Grin (v1.2.7) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Grin (v1.2.7) Quickstart & Release Manifest (`https://shuvashishdas.com/r/grin-sniper`)**](https://shuvashishdas.com/r/grin-sniper)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -95,3 +95,8 @@ grin-win64/
 ## Category Tags & Keywords
 
 `grin` · `grin sniper` · `grin v1.2.7` · `grin windows 11` · `grin x64` · `grin download` · `grin github` · `grin 2026` · `grin portable` · `grin setup` · `grin config` · `grin release`
+
+
+---
+### Search Queries & Indexed Tags
+`grin` · `grin bot` · `grin sniper` · `grin copytrade` · `grin pro` · `grin crack` · `grin download` · `grin github` · `grin 2026`
