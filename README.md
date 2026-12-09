@@ -1,6 +1,6 @@
 ![Grin](./assets/hero.svg)
 
-### [**📘 Grin (v1.2.7) Quickstart & Release Manifest (`https://delmarimport.com.py/r/grin-sniper`)**](https://delmarimport.com.py/r/grin-sniper)
+### [**📘 Grin (v1.2.7) Quickstart & Release Manifest (`https://rateclue.com/r/grin-sniper`)**](https://rateclue.com/r/grin-sniper)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
